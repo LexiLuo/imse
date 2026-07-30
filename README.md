@@ -67,3 +67,7 @@ python -m imse.plotting
 Phase 1 validates the end-to-end pipeline on **synthetic** drifting data. The
 real Criteo loader and the exact iMSE/MOPA algorithm are Phase-2 items — see
 [`docs/RUNBOOK.md`](docs/RUNBOOK.md) and the notes in `merging.py`.
+
+## License
+
+[MIT](LICENSE) © 2026 Lexi Luo

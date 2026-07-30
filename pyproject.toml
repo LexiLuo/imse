@@ -7,6 +7,7 @@ name = "imse"
 version = "0.1.0"
 description = "incremental Model-Soup Ensemble study on Criteo-format data with concept drift"
 readme = "README.md"
+license = { text = "MIT" }
 requires-python = ">=3.9"
 dependencies = [
     "numpy",
