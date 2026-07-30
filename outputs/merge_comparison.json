@@ -1,0 +1,64 @@
+{
+  "comparison": {
+    "NoMerge": {
+      "mean_pred_auc": 0.7549181945365399,
+      "mean_pred_logloss": 0.8538355827331543,
+      "final_mean_auc": 0.7870060009999639,
+      "mean_forgetting": -0.03208780646342402
+    },
+    "EMA(0.99)": {
+      "mean_pred_auc": 0.7197132606250717,
+      "mean_pred_logloss": 0.7038363516330719,
+      "final_mean_auc": 0.7259650506514799,
+      "mean_forgetting": -0.006251790026408281
+    },
+    "EMA(0.95)": {
+      "mean_pred_auc": 0.7365147380643502,
+      "mean_pred_logloss": 0.6631430685520172,
+      "final_mean_auc": 0.7609572819604079,
+      "mean_forgetting": -0.02444254389605773
+    },
+    "SWA(7)": {
+      "mean_pred_auc": 0.7724214618962901,
+      "mean_pred_logloss": 0.6273743510246277,
+      "final_mean_auc": 0.8039420131648595,
+      "mean_forgetting": -0.03152055126856943
+    },
+    "ModelSoups(5)": {
+      "mean_pred_auc": 0.7723033809774709,
+      "mean_pred_logloss": 0.6325397491455078,
+      "final_mean_auc": 0.802009465882383,
+      "mean_forgetting": -0.02970608490491224
+    },
+    "iMSE": {
+      "mean_pred_auc": 0.7730316551521629,
+      "mean_pred_logloss": 0.6454262832800547,
+      "final_mean_auc": 0.8046337600898547,
+      "mean_forgetting": -0.03160210493769181
+    }
+  },
+  "config": {
+    "days": 6,
+    "n_train": 30000,
+    "n_eval": 8000,
+    "vocab": 5000,
+    "emb": 64,
+    "bottom": [
+      512,
+      256,
+      64
+    ],
+    "top": [
+      512,
+      256,
+      1
+    ],
+    "epochs": 2,
+    "bs": 1024,
+    "lr": 0.001,
+    "seed": 0,
+    "outdir": "/data/users/lexiluo/projects/imse/outputs"
+  },
+  "device": "cuda",
+  "wallclock_sec": 10.7
+}

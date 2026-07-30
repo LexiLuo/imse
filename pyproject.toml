@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "imse"
+version = "0.1.0"
+description = "incremental Model-Soup Ensemble study on Criteo-format data with concept drift"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy",
+    "torch",
+    "scikit-learn",
+    "matplotlib",
+]
+
+[project.scripts]
+imse-run = "imse.experiment:main"
+imse-plot = "imse.plotting:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
